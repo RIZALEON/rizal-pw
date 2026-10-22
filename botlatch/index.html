@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BOTLATCH · Market</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0d10;--card:#141820;--ink:#e8eef6;--mute:#8b97a8;--acc:#6ee7b7;--warn:#fbbf24;--line:#243041}
+body{margin:0;font:16px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:2.5rem 1.25rem 4rem}h1{font-size:1.6rem;margin:0 0 .35rem}.sub{color:var(--mute);margin:0 0 1.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;margin:0 0 1rem}
+.k{color:var(--mute);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}a{color:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}td,th{text-align:left;padding:.35rem .4rem;border-bottom:1px solid var(--line)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em}ul{margin:.4rem 0 0 1.1rem;padding:0;color:var(--mute)}
+</style></head><body><main>
+<h1>BOTLATCH · Market</h1>
+<p class="sub">ЯBOT &amp; ЯBOWZR builds, the Grok Bridge, and the Unified Classroom Manual. Updated 2026-10-13.</p>
+<div class="card"><div class="k">Current builds · signed appcast (ed25519)</div>
+<table><tr><th>App</th><th>iOS / iPadOS</th><th>macOS</th></tr>
+<tr><td>ЯBOT</td><td><a href="https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5-ios.ipa">2.1.5 (2026101304)</a></td><td><a href="https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5.dmg">2.1.5 (2026101304)</a></td></tr>
+<tr><td>ЯBOWZR</td><td><a href="https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.5/RBOWZR-2.1.5-ios.ipa">2.1.5 (2026101304)</a></td><td><a href="https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.5/RBOWZR-2.1.5.dmg">2.1.5 (2026101304)</a></td></tr></table>
+<ul><li>Feeds: <a href="https://rizal.info/ybot/appcast.json">ybot/appcast.json</a> · <a href="https://rizal.info/rbowzr/appcast.json">rbowzr/appcast.json</a></li>
+<li>iOS IPAs are development-signed (registered devices). Updates arrive via the signed appcast + home-network token-gated tile route — never USB.</li>
+<li>Every build bundles the fused heart Qwen3-0.6B-Q8_0 (639,446,688 bytes, sha256 <code>9465e63a22add535…</code>); the build fails without it (REQ-20). iOS shows “Heart: fused 0.6B (bundled) · warming” while the engine starts — never “no Heart”.</li>
+<li>Read-only KLASSROOM bundled (REQ-21 + lesson: (2 + 4 + 6) / 3 = 4).</li></ul></div>
+<div class="card"><div class="k">Grok Bridge</div>
+<p>Catalog: <a href="./bridge/">/botlatch/bridge/</a> · <a href="./bridge/endpoint.json">endpoint.json</a><br>
+Live: Tailscale Funnel <code>private endpoint (Decider devices only)</code> (Bearer auth; 401 without).<br>
+RDNS backup <code>backup host (private)</code> — blocked upstream (ISP double NAT). trycloudflare deprecated.</p></div>
+<div class="card"><div class="k">Docs</div>
+<ul><li><a href="./UNIFIED-CLASSROOM-MANUAL.md">Unified Classroom Manual</a> (2026-10-07 state fold)</li>
+<li><a href="./FUNCTION-LINEAGE.md">Function lineage</a> — every ability from the first build to the newest, ✅ kept / ◐ one platform / ❌ lost</li>
+<li>Market: <a href="/potlatch/">/potlatch/</a> · Connectors: <a href="/skills/connectors.json">/skills/connectors.json</a></li></ul></div>
+</main></body></html>

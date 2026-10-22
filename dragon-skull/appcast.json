@@ -1,0 +1,103 @@
+{
+  "app" : {
+    "arch" : "amd64",
+    "ed25519" : "vfW7pceGJLLyd27X4PokQdPcWq3VO1BB/wGOwH1tg5qW/1IMhFE3AL7xlFD1VNgIpnD9blqaT6vtX2b71PDkBQ==",
+    "id" : "info.rizal.dragon-skull",
+    "kind" : "app",
+    "name" : "dragon-skull_1.0.0_amd64.deb",
+    "notes" : "DRAGON SKULL 1.0.0 · Linux amd64 .deb · ЯBOWZR chat shell + llama.cpp + IBM Granite 4.0 H 1B Q4_K_M (Apache-2.0) · fully offline · model sha256-verified at launch",
+    "platform" : "linux",
+    "sha256" : "dc5081ba569e7eb829160bf4a6a4c44053432459539b953a1a63b1be4f1f0db4",
+    "size" : 901676756,
+    "title" : "DRAGON SKULL",
+    "url" : "https://github.com/rizalward/RZL-EGG/releases/download/dragon-skull-linux-1.0.0/dragon-skull_1.0.0_amd64.deb",
+    "version" : "1.0.0"
+  },
+  "apps" : {
+    "android" : {
+      "arch" : "arm64-v8a",
+      "ed25519" : "",
+      "id" : "info.rizal.dragon-skull",
+      "kind" : "app",
+      "name" : "DRAGON-SKULL_1.0.2.apk",
+      "notes" : "DRAGON SKULL 1.0.2 · Android .apk · phone layout · new signing key: uninstall 1.0.1 first · new skull icon and logo · new layout · identity prompt · IBM Granite 4.0 H 1B Q4_K_M (Apache-2.0) · llama.cpp b11715 · fully offline · model sha256-verified at launch",
+      "platform" : "android",
+      "sha256" : "f4480964cae0305ce48229dbf7458496ad8860b2f975f1be77129f7d4200bc60",
+      "size" : 932133916,
+      "title" : "DRAGON SKULL",
+      "url" : "https://github.com/rizalward/RZL-EGG/releases/download/dragon-skull-android-1.0.2/DRAGON-SKULL_1.0.2.apk",
+      "version" : "1.0.2"
+    },
+    "ios" : {
+      "arch" : "arm64",
+      "ed25519" : "",
+      "id" : "info.rizal.dragon-skull",
+      "kind" : "app",
+      "name" : "DRAGON-SKULL_1.0.4_ios-UNSIGNED-sideload.ipa",
+      "notes" : "DRAGON SKULL 1.0.4 (build 6) · iOS .ipa · UNSIGNED sideload (no Apple signature, no provisioning profile): re-sign on install with your own Apple ID / sideload tool · same features as macOS 1.0.4",
+      "platform" : "ios",
+      "sha256" : "d0589fdb44c001a3ae6af1aa1847df5b0ac8edbbb7578814009860c6b7b87015",
+      "size" : 902080457,
+      "title" : "DRAGON SKULL",
+      "unsigned" : true,
+      "url" : "https://github.com/rizalward/RZL-EGG/releases/download/dragon-skull-ios-1.0.4/DRAGON-SKULL_1.0.4_ios-UNSIGNED-sideload.ipa",
+      "version" : "1.0.4"
+    },
+    "linux" : {
+      "arch" : "amd64",
+      "ed25519" : "vfW7pceGJLLyd27X4PokQdPcWq3VO1BB/wGOwH1tg5qW/1IMhFE3AL7xlFD1VNgIpnD9blqaT6vtX2b71PDkBQ==",
+      "id" : "info.rizal.dragon-skull",
+      "kind" : "app",
+      "name" : "dragon-skull_1.0.0_amd64.deb",
+      "notes" : "DRAGON SKULL 1.0.0 · Linux amd64 .deb · ЯBOWZR chat shell + llama.cpp + IBM Granite 4.0 H 1B Q4_K_M (Apache-2.0) · fully offline · model sha256-verified at launch",
+      "platform" : "linux",
+      "sha256" : "dc5081ba569e7eb829160bf4a6a4c44053432459539b953a1a63b1be4f1f0db4",
+      "size" : 901676756,
+      "title" : "DRAGON SKULL",
+      "url" : "https://github.com/rizalward/RZL-EGG/releases/download/dragon-skull-linux-1.0.0/dragon-skull_1.0.0_amd64.deb",
+      "version" : "1.0.0"
+    },
+    "macos" : {
+      "arch" : "arm64",
+      "ed25519" : "",
+      "id" : "info.rizal.dragon-skull",
+      "kind" : "app",
+      "name" : "DRAGON-SKULL_1.0.4_macos-arm64.zip",
+      "notes" : "DRAGON SKULL 1.0.4 (build 6) · macOS arm64 .zip (ad-hoc signed) · memory index (test/command turns not recalled; coding prompts skip recall) · DRAGONGATE log fix · no key/token/pairing · IBM Granite 4.0 H 1B Q4_K_M (Apache-2.0) · fully offline",
+      "platform" : "macos",
+      "sha256" : "e6064b258e4b133045a990466b5f3f3483ab0fd007478ea52477ff80e6450b9a",
+      "size" : 908615701,
+      "title" : "DRAGON SKULL",
+      "url" : "https://github.com/rizalward/RZL-EGG/releases/download/dragon-skull-macos-1.0.4/DRAGON-SKULL_1.0.4_macos-arm64.zip",
+      "version" : "1.0.4"
+    },
+    "ubuntu-touch" : {
+      "arch" : "arm64",
+      "ed25519" : "",
+      "framework" : "ubuntu-sdk-20.04",
+      "id" : "info.rizal.dragon-skull",
+      "kind" : "app",
+      "name" : "dragonskull.rizal_1.0.3_arm64.click",
+      "notes" : "DRAGON SKULL 1.0.3 · Ubuntu Touch arm64 .click (dragonskull.rizal) · phone layout · new skull icon and logo · new layout · identity prompt · IBM Granite 4.0 H 1B Q4_K_M (Apache-2.0) · llama.cpp b11715 · fully offline · model sha256-verified at launch",
+      "platform" : "ubuntu-touch",
+      "sha256" : "d87a27a2967d3c906cfa71ac75e17b16b65f5e009ea9c173d9d8d0bad114268a",
+      "size" : 894668958,
+      "title" : "DRAGON SKULL",
+      "url" : "https://github.com/rizalward/RZL-EGG/releases/download/dragon-skull-ubtouch-1.0.3/dragonskull.rizal_1.0.3_arm64.click",
+      "version" : "1.0.3"
+    }
+  },
+  "eggs" : [],
+  "feed" : "https://rizal.pw/dragon-skull/appcast.json",
+  "generated" : "2026-10-18T06:30:00Z",
+  "keyId" : "e5833fdfbbfe",
+  "product" : "DRAGON SKULL",
+  "schema" : "rlab-appcast.v1",
+  "signaturesPending" : [
+    "macos",
+    "android",
+    "ubuntu-touch",
+    "ios"
+  ],
+  "signedMessage" : "rlab-update-v1\\n<kind>\\n<id>\\n<version>\\n<name>\\n<size>\\n<sha256> (ed25519; url not signed)"
+}

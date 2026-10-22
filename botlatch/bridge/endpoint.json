@@ -1,0 +1,85 @@
+{
+  "schema": "rlab.botlatch-bridge.endpoint.v1",
+  "id": "botlatch.bridge",
+  "name": "BOTLATCH · Grok Bridge",
+  "updated": "2026-10-07T00:30:00-0600",
+  "permanent": "https://rizal.info/botlatch/bridge/",
+  "permanentMirrors": [
+    "https://rizal.info/botlatch/bridge/",
+    "https://rizal.info/botlatch/bridge/endpoint.json",
+    "https://rizal.pw/botlatch/bridge/",
+    "https://rizal.info/skills/connectors.json",
+    "https://rizal.info/potlatch/"
+  ],
+  "kind": "catalog",
+  "liveEndpoint": {
+    "url": "private endpoint (Decider devices only)",
+    "paths": "private endpoint (Decider devices only)",
+    "via": "Tailscale Funnel (persistent, set with --bg; survives reboot) -> Neo 127.0.0.1:4872",
+    "auth": "Bearer required; 401 without token",
+    "label": "permanent live"
+  },
+  "status": "Live",
+  "skill": "grok.bridge",
+  "auth": "Bearer token from Neo Keychain (rlab.supergrok-bridge.token). Refuse if missing. Never paste the token.",
+  "live": {
+    "bind": "127.0.0.1:4872",
+    "host": "<your-mac>",
+    "paths": {
+      "health": "GET /health (no auth)",
+      "ping": "POST /v1/grok-bridge/ping",
+      "handoff": "POST /v1/grok-bridge/handoff",
+      "recall": "POST /v1/grok-bridge/recall",
+      "stealth": "POST /v1/grok-bridge/stealth",
+      "status": "POST /v1/grok-bridge/status"
+    },
+    "note": "Public live calls go to the Tailscale Funnel URL (liveEndpoint.url). GitHub Pages (this catalog) is static and cannot proxy.",
+    "publicUrl": "private endpoint (Decider devices only)"
+  },
+  "deprecatedPublic": {
+    "url": "retired tunnel (private)",
+    "label": "deprecated",
+    "note": "trycloudflare quick tunnel. Deprecated, kept as backup only; changes if the tunnel restarts."
+  },
+  "backups": [
+    {
+      "url": "backup endpoint (private)",
+      "kind": "rtailscale + RDNS (backup host (private) A record via Unstoppable Domains, launchd info.rizal.rdns-update every 10 min)",
+      "status": "backup — blocked upstream: router forward 8443 saved, ISP box (double NAT) blocks inbound"
+    },
+    {
+      "url": "retired tunnel (private)",
+      "kind": "trycloudflare quick tunnel",
+      "status": "deprecated — backup only; URL changes if the tunnel restarts"
+    }
+  ],
+  "hosting": {
+    "durablePublicHttps": "GitHub Pages (rizal.info / rizal.pw)",
+    "cloudflareAccount": "none (Decider has no Cloudflare account)",
+    "namedTunnel": "aborted",
+    "reverseProxyOnPages": "impossible (static only)",
+    "livePublicHttps": "Tailscale Funnel private endpoint (Decider devices only)",
+    "rdnsBackup": "backup host (private) via rtailscale + RDNS — router forward saved, blocked upstream by ISP box (double NAT)"
+  },
+  "seats": {
+    "RBOT": {
+      "app": "ЯBOT",
+      "mouth": "yabot"
+    },
+    "RBWR": {
+      "app": "ЯBOWZR",
+      "mouth": "yabowzr"
+    }
+  },
+  "plate": 80,
+  "ios": "paused",
+  "proof": {
+    "date": "2026-10-07",
+    "via": "private endpoint (Decider devices only)",
+    "unauth": "POST /ping without token -> 401 unauthorized",
+    "ping": "200 pong, relay ok, mode Live",
+    "handoff": "200 plate 80 RBOT->RBWR; RBWR heart=real",
+    "recall": "200 plate 80 RBWR->RBOT; RBOT heart=real",
+    "token": "Neo Keychain, never printed"
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "app" : {
+    "build" : "2026101304",
+    "ed25519" : "BmPABCjy4t8cDvabjlGp+R3XII1d4ZOU6ql8zj1pS/3KnLuJIFS88GLzl7NwWAkLvSg+IrwuYemQiKeSHQxKDw==",
+    "id" : "io.github.rizaleon.yaaim",
+    "kind" : "app",
+    "minimumSystemVersion" : "26.6.2",
+    "name" : "YBOT-2.1.5.dmg",
+    "notes" : "ЯBOT 2.1.5 (2026101304) · ALL 8 APPS ONE NUMBER · BATIBABOX memory organ (SPINE → BATIBABOX → HEART) with true vector search, all .rzl (384-d model + float16 vectors, built once) · recall + Garage BATIBABOX panel · SCROLL <app> + doc library (docs · doc open) · version-question fix · bridge pairing cached (no Keychain prompt)",
+    "sha256" : "421e806912484409f43876afe85a63b4a397cf02091a1d6aa64e75d7d959bcb1",
+    "size" : 697327550,
+    "title" : "ЯBOT",
+    "url" : "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5.dmg",
+    "version" : "2.1.5"
+  },
+  "apps" : {
+    "android" : {
+      "build" : "219",
+      "ed25519" : "HCuZsoToONPGOFgCBPEqPNLq+2emNve+khTyJczolD93mF5dAFu5gyRZLZteuHIAWkCJMET+2JiKbtVkX/0XAQ==",
+      "id" : "local.rizal.yabot",
+      "kind" : "app",
+      "name" : "YBOT-2.1.9-android-debug.apk",
+      "notes" : "android 2.1.9 (219) · debug-signed (same Android debug cert as 2.1.8) · public-scrubbed · macOS/iOS 2.1.9 held (not clean)",
+      "platform" : "android",
+      "sha256" : "42c5557df8c3b492973ad2a493e1e60793f731c67e704bb33e5cd6c3d732f295",
+      "size" : 20996705,
+      "url" : "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.9/YBOT-2.1.9-android-debug.apk",
+      "version" : "2.1.9"
+    },
+    "ios" : {
+      "build" : "2026101304",
+      "ed25519" : "bJBF1RNvIotRWA9GVvDrqlHLwdtyYPduT7GurMFfrq9QR35lTOMKo8/+na88VusfCZQMINQkpO+MAFktAzQjCQ==",
+      "heart" : {
+        "bytes" : 639446688,
+        "id" : "qwen3-0.6b-q8",
+        "path" : "FusedPygmy.rzl/heart/heart.gguf",
+        "sha256" : "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031"
+      },
+      "id" : "io.github.rizaleon.yaaim",
+      "kind" : "app",
+      "name" : "YBOT-2.1.5-ios.ipa",
+      "notes" : "ios 2.1.5 (2026101304) · ALL 8 APPS ONE NUMBER · BATIBABOX memory organ (SPINE → BATIBABOX → HEART) with true vector search, all .rzl (384-d model + float16 vectors, built once) · recall + Garage BATIBABOX panel · SCROLL <app> + doc library (docs · doc open) · version-question fix · bridge pairing cached (no Keychain prompt) · development-signed IPA (registered devices)",
+      "platform" : "ios",
+      "route" : "signed appcast + home-network-only token-gated iPhone→Mac tile route (never USB)",
+      "sha256" : "e062bd831725bc809dc12c514d3a41f112b46c3fc958054d031d6f4951ec7435",
+      "size" : 690192072,
+      "store" : "",
+      "url" : "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5-ios.ipa",
+      "version" : "2.1.5"
+    },
+    "ipados" : {
+      "build" : "2026101304",
+      "ed25519" : "exelTo7o0ioUR5cfvifx+iwL/3pdS6iOwoEfE0Lr9UDwvBJqjZjuDsfLHRW2UNEy6+KlRAlJIkU3JWU0xuP0Aw==",
+      "heart" : {
+        "bytes" : 639446688,
+        "id" : "qwen3-0.6b-q8",
+        "path" : "FusedPygmy.rzl/heart/heart.gguf",
+        "sha256" : "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031"
+      },
+      "id" : "io.github.rizaleon.yaaim",
+      "kind" : "app",
+      "name" : "YBOT-2.1.5-ios.ipa",
+      "notes" : "ipados 2.1.5 (2026101304) · ALL 8 APPS ONE NUMBER · BATIBABOX memory organ (SPINE → BATIBABOX → HEART) with true vector search, all .rzl (384-d model + float16 vectors, built once) · recall + Garage BATIBABOX panel · SCROLL <app> + doc library (docs · doc open) · version-question fix · bridge pairing cached (no Keychain prompt) · development-signed IPA (registered devices)",
+      "platform" : "ipados",
+      "route" : "signed appcast + home-network-only token-gated iPhone→Mac tile route (never USB)",
+      "sha256" : "e062bd831725bc809dc12c514d3a41f112b46c3fc958054d031d6f4951ec7435",
+      "size" : 690192072,
+      "store" : "",
+      "url" : "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5-ios.ipa",
+      "version" : "2.1.5"
+    },
+    "macos" : {
+      "build" : "2026101304",
+      "ed25519" : "/Zj/cFSbi0X2I+vqpspy7mnsPaUhXBxROSbnmA/FGheHvGdKOgVwJQ4xhnPwgwarFwXflY9otzGL1waTXNEVDw==",
+      "id" : "io.github.rizaleon.yaaim",
+      "kind" : "app",
+      "minimumSystemVersion" : "26.6.2",
+      "name" : "YBOT-2.1.5.dmg",
+      "notes" : "ЯBOT 2.1.5 (2026101304) · ALL 8 APPS ONE NUMBER · BATIBABOX memory organ (SPINE → BATIBABOX → HEART) with true vector search, all .rzl (384-d model + float16 vectors, built once) · recall + Garage BATIBABOX panel · SCROLL <app> + doc library (docs · doc open) · version-question fix · bridge pairing cached (no Keychain prompt)",
+      "sha256" : "421e806912484409f43876afe85a63b4a397cf02091a1d6aa64e75d7d959bcb1",
+      "size" : 697327550,
+      "title" : "ЯBOT",
+      "url" : "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5.dmg",
+      "version" : "2.1.5"
+    }
+  },
+  "eggs" : [
+    {
+      "ed25519" : "eq+M8X/lKSe6xBH/deOiPjDNlumIJKIVkeL9gcBCsZ+ih6ZNh5SJhGAfa/FnfjazWPUuOgWCw3LFUV/WMHxIAQ==",
+      "hosts" : [
+        "ybot"
+      ],
+      "id" : "bots-panel",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "bots-panel-1.1.10.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "3600d3fa0eafb1e236ee4e4e3dead8f106383161f74844404de576340ca72b96",
+      "size" : 204719,
+      "title" : "ЯBOWZR BOTS PANEL 1.1.10 · Chats list + skills autoload (public: one stock bot, no personal data)",
+      "url" : "eggs/bots-panel-1.1.10.rzl.zip",
+      "version" : "1.1.10"
+    },
+    {
+      "ed25519" : "Vpb5VCBlXzeuPOg+Oy/8WicrBIKgVvWORlKk78jd4Bq4VbVQk70LES9BpduApcZlyLhtBLSNiTtoJmOz4ivNCQ==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "unified-bar",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "unified-bar-1.1.1.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "f366742eb7674d0df6d267061cb9d04d9a5aae22f2b4fef62a24b9e1793bf1b8",
+      "size" : 3006,
+      "title" : "UNIFIED SMART COMMAND SEARCH ADDRESS MANUAL BAR (public catalog)",
+      "url" : "eggs/unified-bar-1.1.1.rzl.zip",
+      "version" : "1.1.1"
+    },
+    {
+      "ed25519" : "qv5jxhQ9Heg3M4JHUEKvv0ogHKSGPGd/1oHCqAJuWOyVAg+r5g3xhwAsfig+OucX/MQtZfVBAv4/rt6ajXwTAw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "rid-roster",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "rid-roster-1.0.1.rzl.zip",
+      "platforms" : [
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "307f9e84f274abbfe948ec9409dd17fe41d45f00614de7a157c176e2917066c3",
+      "size" : 1705,
+      "title" : "ЯID roster (public) · zero seats · one bot slot, ЯID minted on first run",
+      "url" : "eggs/rid-roster-1.0.1.rzl.zip",
+      "version" : "1.0.1"
+    },
+    {
+      "ed25519" : "l48S1dHMhVfJU7F4+GmShDUYml/nnVSBql3So6fjow7TDjytgF2MVC1Vi0EzBEAIK53+8I4Pwvl89USm5yTYDw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "machine-mind",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "machine-mind-1.0.0.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "e0ff22e4c533d09f7ac526fc62b496c31c3e411bac748aef790049e0ffcbf549",
+      "size" : 9100,
+      "title" : "MACHINE-MIND 1.0.0 · base: manual rules + functions, integrated command list + abilities, local-only transcript · VERSION LAW 2026-10-08",
+      "url" : "eggs/machine-mind-1.0.0.rzl.zip",
+      "version" : "1.0.0"
+    },
+    {
+      "ed25519" : "U28vtXiT9XQ711WGtGmhcyD9BSMLapLgz3HPerjq9C1BRZMZ+vtwr/L47Ue2ojeaK2hkGsF9tFYJLzBD0UGsDw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "rvm-linux",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RVM-LINUX-0.1.2.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "cfd77a1921fe800e14eb4e03388c5cb31bcb1c9606fb4318dc12ef5d5feb7791",
+      "size" : 5335387,
+      "title" : "ЯVM Linux 0.1.2 · TinyEMU RISC-V64 · Linux 4.15 + BusyBox · script blobs for WKWebView · rvmget · GPL source: rizal.info/src/rvm-linux-0.1.0/",
+      "url" : "eggs/RVM-LINUX-0.1.2.rzl",
+      "version" : "0.1.2"
+    },
+    {
+      "ed25519" : "buHnFMq63OTsVS1osholawFt5D5bx/RxW/5ACvv2HlILkyFxfU/N9j7awgXwtUxgUZb0IgEOJTFbuHN4coDdBA==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "rlink-drop",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RLINK-DROP-0.1.3.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "95f8db4ea8a1e851672ad6807648350f15d060f458135e2608697c175e4dafc9",
+      "size" : 36563,
+      "title" : "ЯLINK-DROP 0.1.3 · public scrub of 0.1.2 (device UDID removed from the spec doc) · same behaviour · own page connect-src https://api.github.com only",
+      "url" : "eggs/RLINK-DROP-0.1.3.rzl",
+      "version" : "0.1.3"
+    },
+    {
+      "ed25519" : "it1IaG5/tl0GlKs/Rp/0UFE9lQDeZK7tGedVZJrWI8tJfcC3+hgdVOrIo3APOCOzm+WhFEPsXxhdOLCyFEbVDg==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "rlink-relay",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RLINK-RELAY-0.1.1.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "0213a48cf67c9a55b0431f2c5fc0b73d49d780fc58b20e920a7b17a998a63811",
+      "size" : 8412,
+      "title" : "ЯLINK relay 0.1.1 · hub ⇄ ЯSEED (LAN) · LIVE VERSION reopen · version from the installed manifest",
+      "url" : "eggs/RLINK-RELAY-0.1.1.rzl",
+      "version" : "0.1.1"
+    },
+    {
+      "ed25519" : "SdNvYtA/4viPQjmXMl9yg/uOVo9qWsa9VdSKxk9biE5xOoO9k+NAsDKdS6kSEYAT3Y6lEHMO/2izx7YU74mZAA==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "rbotbridge",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RBOTBRIDGE-1.0.1.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "e80d9fc699695d827f5350c4c072c53867f65e785b3b1b78adc606a152745dbb",
+      "size" : 11126,
+      "title" : "RBOTBRIDGE 1.0.1 · in-app bot bridge skill · SKILL.md → SKILL.rzl (.rzl only) · page CSP connect-src none · LIVE VERSION reopen",
+      "url" : "eggs/RBOTBRIDGE-1.0.1.rzl",
+      "version" : "1.0.1"
+    },
+    {
+      "ed25519" : "H4BwjYKsbRaY1S8bfN0hUQju6KZR8J8j3NhsRwybauq9bY2UvaQk7IGByBLOf+0g3jNM2ta600rCvWe/USUJAg==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "yaseed",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RSEED-0.1.8.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "6e71d32839729beefd9bb66da4cede87a3ec83664ff6b460c4e3029ca19b2b91",
+      "size" : 411078,
+      "title" : "ЯSEED 0.1.8 · /rvm linux run passes the full command line (paced console input) · chained ?cmd= links (boot;run;run) · Linux console in-flow above the readout · every /rvm + /rseed command and reply to the chat log and the paired Neo botbridge (rvm-out) · pins rvm-linux 0.1.2 · offline (public)",
+      "url" : "eggs/RSEED-0.1.8.rzl",
+      "version" : "0.1.8"
+    },
+    {
+      "ed25519" : "Rn6FvdWh7iuS9pzVCOC0DKfYRrgtYtCSpTtNXWLt4TpyTvY8tPGXMWOOtwYyOeTELe+zKt7Zc3lyshfvtCgZBw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "rvm",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RVM-0.1.3.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "be5fd11c7bc5d0b5c2515440196c182723677f0cfa0c09918c59e68d51b9ede4",
+      "size" : 40190,
+      "title" : "ЯVM 0.1.3 · /rvm linux run full command line (paced console input, Run fires once) · ?cmd= chains · console in-flow above the readout · output to chat log + paired Neo botbridge (rvm-out) · pins rvm-linux 0.1.2",
+      "url" : "eggs/RVM-0.1.3.rzl",
+      "version" : "0.1.3"
+    },
+    {
+      "ed25519" : "EU0qRNjkDObslHSe9zqcLWpj+ufycBqAo0lCX31AA0ga4z4IZybjXM6uexyOBRxQ1rbmdquRPkW6YvQTVigBBg==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "rzldoc",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RZLDOC-0.1.5.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "c039ab90acc72086fcba33e11c9a31668d05ddf3ce8f188a5d7d3f34ac566fd7",
+      "size" : 81091,
+      "title" : "rzldoc 0.1.5 · RZL-DOC reader + universal .rzl router · header card + markdown (.rzl/.md/.markdown/.txt) · read-only package/heart inspector · add-only",
+      "url" : "eggs/RZLDOC-0.1.5.rzl",
+      "version" : "0.1.5"
+    },
+    {
+      "ed25519" : "tzvLxJOdWle4ZoEq2nPjAqQ6MJ2HofvZFJ4Ejty2n0uxDl08Kj93qvqaelJX0R69i9cnf8PCK/wO5EIq0O3hCg==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "machine-mind",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "machine-mind-1.0.1.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "5bd78bea581f97014b7ed6a2ecfc49582753751a32932ee85789dc0a2f2a1501",
+      "size" : 10573,
+      "title" : "MACHINE-MIND 1.0.1 · base: manual rules + functions, integrated command list + abilities, local-only transcript · VERSION LAW 2026-10-08",
+      "url" : "eggs/machine-mind-1.0.1.rzl.zip",
+      "version" : "1.0.1"
+    },
+    {
+      "ed25519" : "e7jV/gF3n9H/Nq2X6ARSKAOTClo1jl3z7vxmgoY4MvLdxqGIwbPTDiNCyJ5Wi4SmGIwGliwUjTFCSii5RuUuAA==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "batibabox-embed",
+      "kind" : "egg",
+      "minHostVersion" : "2.1.5",
+      "name" : "BATIBABOX-EMBED-2.1.5.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "4b47f7b6671f83f9f47c9cc4df7e90dd4581329e77e34ad9c8e3a58c398b9f69",
+      "size" : 11143195,
+      "title" : "BATIBABOX 2.1.5 · ЯENJIN memory organ + .rzl vector model (static-retrieval-mrl-en-v1, Apache-2.0, 384-d int8) · RVM-seated · add-only",
+      "url" : "eggs/BATIBABOX-EMBED-2.1.5.rzl",
+      "version" : "2.1.5"
+    },
+    {
+      "ed25519" : "hga2ZwNOemgYKpx/aWu9oHCQ0qaGx9CyC9L2SDMjcYepdOIH5+2dGPQPLMvpqOwc+nI193kLXxRsvq+vf7KiDw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "yaseed",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RSEED-0.1.9.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "ca846f22a65cac32a6954acb96027f32d0de1cb6110b5b0060a8eb795b818da1",
+      "size" : 421166,
+      "title" : "ЯSEED 0.1.9 · public scrub of 0.1.8: link allow-list trusts signers by public-key id, owner ID read from this device (no personal IDs bundled) · same functions · 0.1.8 kept",
+      "url" : "eggs/RSEED-0.1.9.rzl",
+      "version" : "0.1.9"
+    },
+    {
+      "ed25519" : "VQBx0QKxJDZPXqPfWEo/lesU8E7O4eK6viDLn+ttEeddg1k3Z7/cKcg4WUj/1PYH8WnOyPA9g7qdPUiQRd6ZBA==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "batibabox-embed",
+      "kind" : "egg",
+      "minHostVersion" : "2.0.0",
+      "name" : "BATIBABOX-EMBED-2.1.7-rvm2.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados",
+        "android",
+        "ubuntu-touch",
+        "linux"
+      ],
+      "revision" : "rvm2",
+      "sha256" : "c4f67a979336dbc6f5eb9445bd3c131c07493ce0d9ff5c18ff0c87fee5114633",
+      "size" : 11158584,
+      "state" : "PUBLISHED · revision rvm2 (data only; native Swift/Kotlin/Rust source removed, lives in source tree + app builds)",
+      "title" : "BATIBABOX 2.1.7 rvm2 · conversation + action skills on the ЯVM · data-only (fixes rvm1 Cargo.toml rejection)",
+      "url" : "eggs/BATIBABOX-EMBED-2.1.7-rvm2.rzl.zip",
+      "version" : "2.1.7"
+    },
+    {
+      "ed25519" : "nOrPHm9FbFcciLkSpXAPZ8aKOBEiG231E1484IFnN4k80aO73Rq5iKYvmoNzgF4Kt3mlDDMCD0Um8m+RW5hBCw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "batibabox-embed",
+      "keyId" : "e5833fdfbbfe",
+      "kind" : "egg",
+      "minHostVersion" : "2.0.0",
+      "name" : "BATIBABOX-EMBED-2.1.7-rvm1.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados",
+        "android",
+        "ubuntu-touch",
+        "linux"
+      ],
+      "sha256" : "e627d78be629ded78b218bef98a21c2cbefe15a70a35145f2d8ca6b04337776e",
+      "size" : 11680424,
+      "state" : "PUBLISHED 2026-10-15 · Rizal go 02:04 MT",
+      "title" : "BATIBABOX 2.1.7 rvm1 · conversation + action skills ported to the ЯVM (rvm.v1) · 2.1.7 base zip kept",
+      "url" : "eggs/BATIBABOX-EMBED-2.1.7-rvm1.rzl.zip",
+      "version" : "2.1.7"
+    },
+    {
+      "ed25519" : "lxmkyT5nKSFrUCoIJGzEWHAxRvq+XDAlZ5xuPcGAj2ZGDr3z+G3GWbP6xzo3AvjU0bs6Li6kqoVNpD/mDqnnDA==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "egg-ping",
+      "kind" : "egg",
+      "minHostVersion" : "1.1.2",
+      "name" : "egg-ping-0.0.2.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados",
+        "linux"
+      ],
+      "sha256" : "a1af957090e78e227d010a57c1e3735e41e78949366e9961d6ad0359bed0f893",
+      "size" : 1208,
+      "title" : "egg-ping 0.0.2 · no-op update test",
+      "url" : "eggs/egg-ping-0.0.2.rzl.zip",
+      "version" : "0.0.2"
+    },
+    {
+      "ed25519" : "MdbmEWwEXFWXgHPHfEwkPvqBykb456AwmE5DwljSERoLwhT+hq5vo512JNOrUHeJgsgHuUb1NdDUenKBMa0NDQ==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "spong",
+      "kind" : "egg",
+      "minHostVersion" : "1.1.2",
+      "name" : "spong-0.0.2.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados",
+        "linux"
+      ],
+      "sha256" : "928354bf3f46785f720b6d3244da2c2ffa955ce23d52429b6226de5367b1c7fb",
+      "size" : 4119,
+      "title" : "SPONG 0.0.2 · /spong RWEB reachability (read-only) · public scrub: no LAN addresses bundled; LAN targets come from this device only (rlab.spong.targets)",
+      "url" : "eggs/spong-0.0.2.rzl.zip",
+      "version" : "0.0.2"
+    },
+    {
+      "ed25519" : "4acmyW62zEI2bsx1ERQPfX4Jma1TueGqjHJcE5qKZdxUmcjUv4T9eGFkX3btTQFet31KRBLiiebqn8FWMAVsCw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "trust-keys",
+      "kind" : "egg",
+      "minHostVersion" : "1.1.2",
+      "name" : "trust-keys-0.0.1.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados",
+        "linux"
+      ],
+      "sha256" : "b71c0a1387909b4a7a7efc033fb35034aaeae8a947f76c150084f3459c1129e6",
+      "size" : 1526,
+      "title" : "trust-keys 0.0.1 · seq 1 · + 17e Face ID P-256 signers (full) · add-only",
+      "url" : "eggs/trust-keys-0.0.1.rzl.zip",
+      "version" : "0.0.1"
+    },
+    {
+      "ed25519" : "cmRE1GthagNPQS+WiOiZTHdxy6vuZSWk4JgbUJ/78ucRfDEIbFlgI7WvLaj7pawl0KNoZULy72Q5qxyu9mPsDw==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "yaseed",
+      "kind" : "egg",
+      "minHostVersion" : "0.3.5",
+      "name" : "RSEED-0.1.10.rzl",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "b297699bb1729dd72a753b530090315e26b57395795f67d4d638d26a69a38e11",
+      "size" : 416583,
+      "title" : "ЯSEED 0.1.10 · + BATIBABOX skills on the ЯVM (bbx-rvm.js + jobs) · native host.read/mind.read when the 2.1.9 app provides it · public scrub · add-only",
+      "url" : "eggs/RSEED-0.1.10.rzl",
+      "version" : "0.1.10"
+    },
+    {
+      "ed25519" : "Q3QrZZW9ZHmQ8IwTLiL4hudUYTYV4Rqgs06ejFqjs2xw2UWhNQy3iHbiykUDvosFjUcXMJ/OqO+WXqp3iyjGBA==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "trust-keys",
+      "kind" : "egg",
+      "minHostVersion" : "1.1.2",
+      "name" : "trust-keys-0.0.2.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados",
+        "linux"
+      ],
+      "sha256" : "5671c2f5fa3fd8f3661f9467a7ce3d741ff6f64c2f54c645d3ed25f19ca8ecd4",
+      "size" : 1656,
+      "title" : "trust-keys 0.0.2 · seq 2 · + moto Android BIOMETRIC_STRONG P-256 signer 18d60c052a15 (full) · add-only",
+      "url" : "eggs/trust-keys-0.0.2.rzl.zip",
+      "version" : "0.0.2"
+    },
+    {
+      "ed25519" : "ZJ3dgnl3fe7ZOd7tAeJ9c6R7RgNEUNP8J+TWuIbVi79PvAYJCjwBObzoBEMzgORZ8QQdUbF+3NOLiKlX+xsvCg==",
+      "hosts" : [
+        "rbowzr",
+        "ybot"
+      ],
+      "id" : "ios-219-rscribe-true",
+      "kind" : "egg",
+      "minHostVersion" : "2.1.9",
+      "name" : "ios-219-rscribe-true-2.1.9.2-public.rzl.zip",
+      "platforms" : [
+        "macos",
+        "ios",
+        "ipados"
+      ],
+      "sha256" : "5874064a7167d31a00bbac55271311beb0171204e20ff9f6222f04b77b15227e",
+      "size" : 14195,
+      "title" : "ЯSCRIBE 0.2 (offline in-app component) + TEST→TRUE · merged 2.1.9.2 · add-only",
+      "url" : "eggs/ios-219-rscribe-true-2.1.9.2-public.rzl.zip",
+      "version" : "2.1.9.2"
+    },
+    {
+      "ed25519" : "RMcieNbCI1l6IHqSRJhmsFnqH/yibLxbUP21nilazo+bBWjK8ddLUaMXKEDU0ei318IkVBrWIt03HzaZj67TCA==",
+      "hosts" : [
+        "ybot"
+      ],
+      "id" : "ios-219-overlay-public",
+      "kind" : "egg",
+      "minHostVersion" : "2.1.9",
+      "name" : "ios-219-overlay-public-2.1.9.1-pub.rzl.zip",
+      "platforms" : [
+        "ios",
+        "ipados"
+      ],
+      "revision" : "pub2-scrubbed",
+      "sha256" : "d57dacebaf33970c15a756546261fb5b5ef4a697172cf7b4cee4228371362616",
+      "size" : 370086,
+      "state" : "PUBLISHED · public scrub (blank roster, no ЯIDs/names/IPs/tokens; heart pin 9465e63a… reference-only; MIT LICENSE)",
+      "title" : "iOS 2.1.9 PUBLIC overlay · THUNDR Live 0.4.1 · folding bot sidebar · identity guard · blank roster · MIT · fused 0.6B heart pin 9465e63a…",
+      "url" : "eggs/ios-219-overlay-public-2.1.9.1-pub.rzl.zip",
+      "version" : "2.1.9.1-pub"
+    }
+  ],
+  "feed" : "https://rizal.info/ybot/appcast.json",
+  "generated" : "2026-10-17T19:58:15Z",
+  "keyId" : "e5833fdfbbfe",
+  "product" : "ЯBOT",
+  "schema" : "rlab-appcast.v1",
+  "signedMessage" : "rlab-update-v1\\n<kind>\\n<id>\\n<version>\\n<name>\\n<size>\\n<sha256> (ed25519; url not signed)",
+  "withdrawn" : [
+    {
+      "date" : "2026-10-15",
+      "id" : "rlink-drop",
+      "name" : "RLINK-DROP-0.1.1.rzl",
+      "reason" : "carried private device data; replaced by rlink-drop 0.1.3",
+      "status" : "withdrawn",
+      "version" : "0.1.1"
+    },
+    {
+      "date" : "2026-10-15",
+      "id" : "rlink-drop",
+      "name" : "RLINK-DROP-0.1.2.rzl",
+      "reason" : "carried private device data; replaced by rlink-drop 0.1.3",
+      "status" : "withdrawn",
+      "version" : "0.1.2"
+    },
+    {
+      "date" : "2026-10-15",
+      "id" : "spong",
+      "name" : "spong-0.0.1.rzl.zip",
+      "reason" : "carried private device data; replaced by spong 0.0.2",
+      "status" : "withdrawn",
+      "version" : "0.0.1"
+    }
+  ]
+}

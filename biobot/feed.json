@@ -1,0 +1,12 @@
+{
+  "name": "biobot-pack",
+  "version": "0.1.0",
+  "url": "https://raw.githubusercontent.com/rizalward/rizal.info/main/biobot/packs/biobot-pack-0.1.0.tar.gz",
+  "sha256": "99265be9dbeac762073c53265e1a174f4a1bf890ad1591bde9428b066398d6a1",
+  "size": 23310610,
+  "mirror": "https://raw.githubusercontent.com/rizalward/rizal.pw/main/biobot/packs/biobot-pack-0.1.0.tar.gz",
+  "pages_url": "https://rizal.info/biobot/packs/biobot-pack-0.1.0.tar.gz",
+  "feed_pages": "http://rizal.pw/biobot/feed.json",
+  "feed_raw": "https://raw.githubusercontent.com/rizalward/rizal.pw/main/biobot/feed.json",
+  "note": "Pack served via raw.githubusercontent.com until GitHub Pages indexes /biobot (sha verified)."
+}

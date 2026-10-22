@@ -1,0 +1,566 @@
+{
+  "schema": "potlatch.v1",
+  "name": "ЯLAB",
+  "storefront": "POTLATCH APP STORE / CRYPTO CASH WALLET",
+  "updated": "2026-10-06T22:44:51-0600",
+  "pricingPolicy": {
+    "model": "donation",
+    "label": "SEND IT",
+    "note": "Apps are free. Optional donation via SEND IT only — free, low-bureaucracy rails. No server, no processor keys in-app."
+  },
+  "treasury": {
+    "payTo": null,
+    "note": "Rizal fills SEND IT rails. No addresses invented."
+  },
+  "sendIt": {
+    "title": "SEND IT",
+    "subtitle": "Optional donation. Lab apps stay free.",
+    "crypto": {
+      "solana": {
+        "address": "",
+        "usdcMint": "",
+        "solUri": "",
+        "qrPayload": ""
+      },
+      "bitcoin": {
+        "onChainAddress": "",
+        "lightning": ""
+      },
+      "ethereum": {
+        "address": ""
+      }
+    },
+    "cashApps": {
+      "cashAppCashtag": "$chaserizal",
+      "venmoHandle": "",
+      "paypalMe": ""
+    },
+    "cards": {
+      "kofiUrl": "",
+      "liberapayUrl": "",
+      "githubSponsorsUrl": ""
+    },
+    "primaryAsset": {
+      "symbol": "Я",
+      "mint": "BB9uA5BuacDnWyDf5Npc9nMb9yFbyThsNrQPBYJ5Q1Lv",
+      "decimals": 9
+    }
+  },
+  "hero": {
+    "id": "ya-os",
+    "title": "Я OS",
+    "label": "Я POTLATCH EXCLUSIVE",
+    "blurb": "Egg / shell platform — one lab OS face across apps and boards.",
+    "backgroundNote": "Cosmic clay art may remain as hero background; title is Я OS (not Cosmic Clay Blaster).",
+    "example": false,
+    "pricing": {
+      "model": "donation",
+      "amount": null,
+      "currency": null,
+      "payTo": null,
+      "cta": "Get",
+      "tipCta": "SEND IT"
+    }
+  },
+  "editorial": [
+    {
+      "id": "feat-potlatch-market",
+      "eyebrow": "MARKET",
+      "title": "Я OS Я POTLATCH APP MARKET",
+      "blurb": "Get the Potlatch App Market: free installs and updates for every Я app, SEND IT donations.",
+      "appId": "potlatch-market",
+      "example": false,
+      "href": "/potlatch/"
+    },
+    {
+      "id": "feat-rbowzr",
+      "eyebrow": "APPS",
+      "title": "ЯBOWZR",
+      "blurb": ".rzl browser shell · Bowser · exact ID info.rizal.rbowzr.native · one tile",
+      "appId": "rbowzr",
+      "example": false
+    },
+    {
+      "id": "feat-ybot",
+      "eyebrow": "BOTS",
+      "title": "ЯBOT",
+      "blurb": "Mind · Heart · Companion — io.github.rizaleon.yaaim · App Group group.info.rizal.rlab",
+      "appId": "ybot",
+      "example": false
+    },
+    {
+      "id": "feat-biobot",
+      "eyebrow": "TOOLS",
+      "title": "BIOBOT lab",
+      "blurb": "Pack / feed tooling — biobot-pack 0.1.0 (sha verified on site).",
+      "appId": "biobot",
+      "example": false
+    },
+    {
+      "id": "feat-skills-connectors",
+      "eyebrow": "SKILLS + CONNECTORS",
+      "title": "grok.bridge · Live",
+      "blurb": "Super Grok · ЯBOT · ЯBOWZR connected. app_say / bot lanes. iOS paused. Catalog /skills/connectors.json",
+      "appId": "grok-bridge",
+      "example": false,
+      "href": "/skills/connectors.json"
+    }
+  ],
+  "tileRow": [
+    "rbowzr",
+    "ybot",
+    "grok-bridge",
+    "potlatch-market",
+    "potlatch-updater",
+    "biobot",
+    "rbowzr-android",
+    "rbowzr-linux",
+    "rbowzr-ubuntu-touch",
+    "grok-conversation",
+    "supergrok-connector"
+  ],
+  "apps": [
+    {
+      "id": "rbowzr",
+      "name": "ЯBOWZR",
+      "bundleIdentifier": "info.rizal.rbowzr.native",
+      "platform": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "tab": "apps",
+      "version": "2.1.5",
+      "build": "2026101304",
+      "downloadURL": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.5/RBOWZR-2.1.5-ios.ipa",
+      "sha256": "fd476935eb3048be84d1df5779ca3ca83a4db2c0cf5297dd8b804f0b6f4ef1eb",
+      "size": 652562980,
+      "status": "available",
+      "statusNote": "2.1.5 (2026101304) iOS/iPadOS development-signed IPA (registered devices) + macOS DMG · all apps update together",
+      "macPublished": {
+        "version": "2.1.5",
+        "build": "2026101304",
+        "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.5/RBOWZR-2.1.5.dmg",
+        "name": "RBOWZR-2.1.5.dmg",
+        "size": 644557104,
+        "sha256": "6e293d64347abace1362fa98671009813de78543197708b50a27fd422a18f3d9"
+      },
+      "icon": "icons/rbowzr.png",
+      "notes": ".rzl browser shell · exact ID · one tile · App Group group.info.rizal.rlab",
+      "appGroup": "group.info.rizal.rlab",
+      "exactBundleID": true,
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    },
+    {
+      "id": "ybot",
+      "name": "ЯBOT",
+      "bundleIdentifier": "io.github.rizaleon.yaaim",
+      "platform": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "tab": "bots",
+      "version": "2.1.5",
+      "build": "2026101304",
+      "downloadURL": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5-ios.ipa",
+      "sha256": "e062bd831725bc809dc12c514d3a41f112b46c3fc958054d031d6f4951ec7435",
+      "size": 690192072,
+      "status": "available",
+      "statusNote": "2.1.5 (2026101304) iOS/iPadOS development-signed IPA (registered devices) + macOS DMG · all apps update together",
+      "macPublished": {
+        "version": "2.1.5",
+        "build": "2026101304",
+        "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5.dmg",
+        "name": "YBOT-2.1.5.dmg",
+        "size": 697327550,
+        "sha256": "421e806912484409f43876afe85a63b4a397cf02091a1d6aa64e75d7d959bcb1"
+      },
+      "icon": "icons/ybot.png",
+      "notes": "Self-update after M1 (same-ID installd).",
+      "appGroup": "group.info.rizal.rlab",
+      "exactBundleID": true,
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    },
+    {
+      "id": "rbowzr-android",
+      "name": "ЯBOWZR Android",
+      "bundleIdentifier": "local.rizal.yabowzr",
+      "platform": [
+        "android"
+      ],
+      "tab": "apps",
+      "version": "0.1.3",
+      "build": null,
+      "downloadURL": "https://rizal.info/rbowzr/android/",
+      "status": "withdrawn",
+      "icon": "icons/rbowzr.png",
+      "notes": "Native Android host · debug APK · update feed /rbowzr/android/updates/",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      },
+      "note": "Android 0.1.3 debug build withdrawn from public (carried private data). A scrubbed Android release needs a rebuild (held)."
+    },
+    {
+      "id": "rbowzr-linux",
+      "name": "ЯBOWZR Linux",
+      "bundleIdentifier": null,
+      "platform": [
+        "linux"
+      ],
+      "tab": "apps",
+      "version": "0.1.0",
+      "build": null,
+      "downloadURL": "https://raw.githubusercontent.com/rizalward/rizal.info/main/rbowzr/linux/ubuntu-os-0.1.0-linux-amd64.tar.gz",
+      "sha256": "a8bc3493bba52a4d9050662c8eb0a5516d4eb3f672bda26447ac3a261f13e3fe",
+      "size": 481393,
+      "status": "published",
+      "icon": "icons/rbowzr.png",
+      "notes": "linux-amd64 shell · linuxeum-darwineus branch",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    },
+    {
+      "id": "rbowzr-ubuntu-touch",
+      "name": "ЯBOWZR Ubuntu Touch",
+      "bundleIdentifier": null,
+      "platform": [
+        "ubuntu-touch"
+      ],
+      "tab": "apps",
+      "version": "0.1.0-ut3",
+      "build": "r2",
+      "downloadURL": "https://raw.githubusercontent.com/rizalward/rizal.info/main/rbowzr/ubuntu-touch/releases/0.1.0-ut3-r2/face.tar.gz",
+      "sha256": "768bd1640e0ddb0de6f4839c927041a59d3e34efa1731f94d572802ae291e6ce",
+      "size": 8820444,
+      "status": "published",
+      "icon": "icons/rbowzr.png",
+      "notes": "face.tar.gz content pack · ubuntu-touch-arm64",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    }
+  ],
+  "tools": [
+    {
+      "id": "potlatch-market",
+      "name": "Я OS Я POTLATCH APP MARKET",
+      "tab": "tools",
+      "version": null,
+      "sha256": null,
+      "status": "published",
+      "notes": "Free installs and updates for every Я app · SEND IT donations · exact IDs · one tile.",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      },
+      "href": "/potlatch/"
+    },
+    {
+      "id": "potlatch-updater",
+      "name": "Potlatch UPDATER",
+      "tab": "tools",
+      "version": null,
+      "sha256": null,
+      "status": "coming soon",
+      "notes": "In-app storefront + on-device re-sign path (M1). USB/devicectl remains primary.",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    },
+    {
+      "id": "biobot",
+      "name": "BIOBOT pack",
+      "tab": "tools",
+      "version": "0.1.0",
+      "downloadURL": "https://raw.githubusercontent.com/rizalward/rizal.info/main/biobot/packs/biobot-pack-0.1.0.tar.gz",
+      "sha256": "99265be9dbeac762073c53265e1a174f4a1bf890ad1591bde9428b066398d6a1",
+      "size": 23310610,
+      "status": "published",
+      "notes": "Pack / feed under /biobot/.",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    },
+    {
+      "id": "grok-bridge",
+      "name": "grok.bridge",
+      "skill": "grok.bridge",
+      "kind": "skill+adapter",
+      "tab": "tools",
+      "version": "0.1.0",
+      "platform": [
+        "macos"
+      ],
+      "downloadURL": "https://rizal.info/skills/grok-bridge.zip",
+      "downloadURLs": {
+        "zip": "https://rizal.info/skills/grok-bridge.zip",
+        "skill": "https://rizal.info/skills/grok-bridge.skill",
+        "catalog": "https://rizal.info/skills/connectors.json"
+      },
+      "sha256": "7787e724e0b82d62e54d2cc54fd7b92ef92e29b7d426cf8137a711765985815b",
+      "size": 6250,
+      "status": "published",
+      "statusNote": "iOS paused. Mac skill+adapter. Permanent catalog /botlatch/bridge. Live on Neo :4872. Token stays on Neo — not in package.",
+      "notes": "Official Super Grok connector skill for RBOT (ЯBOT) + RBWR (ЯBOWZR). Verbs: ping · handoff · recall · stealth · status. Plate 80.",
+      "hosts": [
+        "ybot",
+        "rbowzr"
+      ],
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    },
+    {
+      "id": "grok-conversation",
+      "name": "Bridge conversation · app_say",
+      "kind": "connector",
+      "tab": "tools",
+      "status": "published",
+      "statusNote": "Live with grok.bridge. iOS paused.",
+      "notes": "Conversation tools on the Live bridge: app_say · app_status · transcript_read · botbridge_status · botbridge_join. Lanes RBOT=yabot · RBWR=yabowzr.",
+      "via": "grok.bridge",
+      "downloadURL": "https://rizal.info/skills/connectors.json",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    },
+    {
+      "id": "supergrok-connector",
+      "name": "Super Grok · connected",
+      "kind": "skill+connector",
+      "tab": "tools",
+      "status": "published",
+      "statusNote": "Connected via grok.bridge (Live). Alongside ЯBOT + ЯBOWZR.",
+      "notes": "Super Grok workshop connector. Pairs with grok.bridge skill. Talks to ЯBOT and ЯBOWZR through app_say / bot lanes.",
+      "via": "grok.bridge",
+      "connected": [
+        "supergrok",
+        "yabot",
+        "yabowzr"
+      ],
+      "downloadURL": "https://rizal.info/skills/connectors.json",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    }
+  ],
+  "arcade": [
+    {
+      "id": "ya-os-hero",
+      "name": "Я OS",
+      "tab": "arcade",
+      "example": false,
+      "label": "Я POTLATCH EXCLUSIVE",
+      "notes": "Platform hero. Clay cosmic art is background only.",
+      "pricing": {
+        "model": "donation",
+        "amount": null,
+        "currency": null,
+        "payTo": null,
+        "cta": "Get",
+        "tipCta": "SEND IT"
+      }
+    }
+  ],
+  "hub": {
+    "name": "POTLATCH APP STORE / CRYPTO CASH WALLET",
+    "short": "Я POTLATCH",
+    "sections": [
+      "apps",
+      "bots",
+      "tools",
+      "arcade",
+      "yawallet"
+    ],
+    "deepLinks": [
+      "rzl://potlatch",
+      "rzl://wallet",
+      "yabot://potlatch",
+      "yabot://wallet"
+    ],
+    "note": "One hub. .rzl files stay ЯBOWZR. Keys in Keychain. Explicit confirm. No auto-sends. No invented addresses."
+  },
+  "yaToken": {
+    "symbol": "Я",
+    "name": "Я TOKEN",
+    "mint": "BB9uA5BuacDnWyDf5Npc9nMb9yFbyThsNrQPBYJ5Q1Lv",
+    "decimals": 9,
+    "chain": "solana-mainnet",
+    "primaryRail": true,
+    "tokenblast": {
+      "asOf": "2026-10-05T17:42:00-06:00",
+      "supply": "1000000",
+      "freezeAuthorityHeld": true,
+      "pool": false,
+      "holdersJupiter": 3,
+      "verdict": "peculiar-but-alive"
+    },
+    "note": "Primary rail for SEND IT / payment intents / NFT·trade denomination. No minting from Potlatch."
+  },
+  "paymentForms": [
+    "donation",
+    "trade",
+    "barter",
+    "crypto",
+    "card",
+    "cash",
+    "nft"
+  ],
+  "skills": [
+    {
+      "id": "grok-bridge",
+      "name": "grok.bridge",
+      "kind": "skill+adapter",
+      "version": "0.1.0",
+      "status": "published",
+      "downloadURL": "https://rizal.info/skills/grok-bridge.zip",
+      "downloadURLs": {
+        "zip": "https://rizal.info/skills/grok-bridge.zip",
+        "skill": "https://rizal.info/skills/grok-bridge.skill"
+      },
+      "sha256": "7787e724e0b82d62e54d2cc54fd7b92ef92e29b7d426cf8137a711765985815b",
+      "size": 6250,
+      "ios": "paused",
+      "notes": "Official Super Grok connector skill. Verbs: ping · handoff · recall · stealth · status. Plate 80. Token stays on Neo. Permanent catalog: https://rizal.info/botlatch/bridge/"
+    },
+    {
+      "id": "supergrok-bridge",
+      "name": "SUPERGROK-BRIDGE",
+      "kind": "skill",
+      "status": "published",
+      "notes": "Workshop skill for Super Grok talking to ЯBOT / ЯBOWZR via the bridge (app_say, transcripts, botbridge). Companion to grok.bridge.",
+      "pairsWith": "grok-bridge"
+    }
+  ],
+  "connectors": [
+    {
+      "id": "grok.bridge",
+      "name": "Grok Bridge",
+      "kind": "bridge",
+      "status": "Live",
+      "skill": "grok-bridge",
+      "endpointNote": "Permanent catalog https://rizal.info/botlatch/bridge/. Live: Neo 127.0.0.1:4872 + Bearer. trycloudflare hop temporary. Pages cannot proxy.",
+      "conversation": {
+        "tools": [
+          "app_say",
+          "app_status",
+          "transcript_read",
+          "botbridge_status",
+          "botbridge_join",
+          "bridge_ping",
+          "bridge_handoff",
+          "bridge_recall",
+          "bridge_stealth",
+          "bridge_status"
+        ],
+        "lanes": {
+          "RBOT": "yabot",
+          "RBWR": "yabowzr"
+        },
+        "plate": 80
+      },
+      "connected": [
+        "supergrok",
+        "yabot",
+        "yabowzr"
+      ],
+      "ios": "paused",
+      "endpoint": "https://rizal.info/botlatch/bridge/",
+      "liveLocal": "http://127.0.0.1:4872",
+      "temporaryPublic": "retired tunnel (private)"
+    },
+    {
+      "id": "supergrok",
+      "name": "Super Grok",
+      "kind": "skill+connector",
+      "status": "connected",
+      "via": "grok.bridge",
+      "notes": "Workshop lane caller. Uses app_say / bot lanes through the Live bridge."
+    },
+    {
+      "id": "yabot",
+      "name": "ЯBOT",
+      "kind": "app",
+      "status": "connected",
+      "via": "grok.bridge",
+      "mouth": "yabot",
+      "lane": "RBOT",
+      "notes": "Conversation via app_say on the RBOT workshop lane."
+    },
+    {
+      "id": "yabowzr",
+      "name": "ЯBOWZR",
+      "kind": "app",
+      "status": "connected",
+      "via": "grok.bridge",
+      "mouth": "yabowzr",
+      "lane": "RBWR",
+      "notes": "Conversation via app_say on the RBWR shell lane. Handoff target for plate 80."
+    }
+  ],
+  "skillsConnectors": {
+    "href": "/skills/connectors.json",
+    "title": "Skills and Connectors",
+    "blurb": "grok.bridge Live · Super Grok · ЯBOT · ЯBOWZR · app_say / bot lanes · iOS paused"
+  }
+}

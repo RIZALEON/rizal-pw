@@ -1,0 +1,262 @@
+{
+  "schema": "rlab-downloads.v1",
+  "updated": "2026-10-22",
+  "note": "Build numbers (CFBundleVersion) for feed versions, read from the signed release apps. The appcasts stay the source of truth for version / size / sha256 / url.",
+  "builds": {
+    "info.rizal.rbowzr.native": {
+      "1.1.2": "6",
+      "1.2.2": "9",
+      "1.2.8": "17",
+      "2.1.2": "2026101218",
+      "2.1.4": "2026101303",
+      "2.1.5": "2026101304"
+    },
+    "io.github.rizaleon.yaaim": {
+      "0.3.5": "2026092501",
+      "0.3.8": "2026100507",
+      "2.1.2": "2026101218",
+      "2.1.4": "2026101303",
+      "2.1.5": "2026101304"
+    },
+    "local.rizal.yabowzr": {
+      "2.1.9": "219"
+    },
+    "local.rizal.yabot": {
+      "2.1.9": "219"
+    }
+  },
+  "published": [
+    {
+      "app": "rbowzr",
+      "platform": "macos",
+      "version": "2.1.5",
+      "build": "2026101304",
+      "name": "RBOWZR-2.1.5.dmg",
+      "size": 644557104,
+      "sha256": "6e293d64347abace1362fa98671009813de78543197708b50a27fd422a18f3d9",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.5/RBOWZR-2.1.5.dmg"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "ios",
+      "version": "2.1.5",
+      "build": "2026101304",
+      "name": "RBOWZR-2.1.5-ios.ipa",
+      "size": 652562980,
+      "sha256": "fd476935eb3048be84d1df5779ca3ca83a4db2c0cf5297dd8b804f0b6f4ef1eb",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.5/RBOWZR-2.1.5-ios.ipa"
+    },
+    {
+      "app": "ybot",
+      "platform": "macos",
+      "version": "2.1.5",
+      "build": "2026101304",
+      "name": "YBOT-2.1.5.dmg",
+      "size": 697327550,
+      "sha256": "421e806912484409f43876afe85a63b4a397cf02091a1d6aa64e75d7d959bcb1",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5.dmg"
+    },
+    {
+      "app": "ybot",
+      "platform": "ios",
+      "version": "2.1.5",
+      "build": "2026101304",
+      "name": "YBOT-2.1.5-ios.ipa",
+      "size": 690192072,
+      "sha256": "e062bd831725bc809dc12c514d3a41f112b46c3fc958054d031d6f4951ec7435",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.5/YBOT-2.1.5-ios.ipa"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "macos",
+      "version": "2.1.4",
+      "build": "2026101303",
+      "name": "RBOWZR-2.1.4.dmg",
+      "size": 633227872,
+      "sha256": "7a1ff4b1585237759297a787066411cd7e9412fe080301db6912ab29aadbbd0e",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.4/RBOWZR-2.1.4.dmg"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "ios",
+      "version": "2.1.4",
+      "build": "2026101303",
+      "name": "RBOWZR-2.1.4-ios.ipa",
+      "size": 642387485,
+      "sha256": "189e3958ea2a188368fb74e189285a517616169a477b9980ef6da34217fb612d",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.4/RBOWZR-2.1.4-ios.ipa"
+    },
+    {
+      "app": "ybot",
+      "platform": "macos",
+      "version": "2.1.4",
+      "build": "2026101303",
+      "name": "YBOT-2.1.4.dmg",
+      "size": 686111786,
+      "sha256": "c329e9d9bfdfae82867bb85a3e92691073afd7c7edfa675d45874701110d81cc",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.4/YBOT-2.1.4.dmg"
+    },
+    {
+      "app": "ybot",
+      "platform": "ios",
+      "version": "2.1.4",
+      "build": "2026101303",
+      "name": "YBOT-2.1.4-ios.ipa",
+      "size": 680079512,
+      "sha256": "e399f3d394500e5dbd750abf2aade9f12bf87f5740a77df72bb578ae2b7f11ed",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.4/YBOT-2.1.4-ios.ipa"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "macos",
+      "version": "2.1.2",
+      "build": "2026101218",
+      "name": "RBOWZR-2.1.2.dmg",
+      "size": 631785736,
+      "sha256": "5b5bacfce8afcf569a6e2ef8dd40ebd3329820177e51dd1cec65c459d721ddc2",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.2/RBOWZR-2.1.2.dmg"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "ios",
+      "version": "2.1.2",
+      "build": "2026101218",
+      "name": "RBOWZR-2.1.2-ios.ipa",
+      "size": 641114530,
+      "sha256": "c17a44cf47caf0e69bcc6ff64ccba442f1b69f751339592bd0397218db169420",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.2/RBOWZR-2.1.2-ios.ipa"
+    },
+    {
+      "app": "ybot",
+      "platform": "macos",
+      "version": "2.1.2",
+      "build": "2026101218",
+      "name": "YBOT-2.1.2.dmg",
+      "size": 685673801,
+      "sha256": "26b71749698505218d13eeece9192017883fa36ad880d0f3608032c2dd8e1dcb",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.2/YBOT-2.1.2.dmg"
+    },
+    {
+      "app": "ybot",
+      "platform": "ios",
+      "version": "2.1.2",
+      "build": "2026101218",
+      "name": "YBOT-2.1.2-ios.ipa",
+      "size": 679864546,
+      "sha256": "fcf6b9430122eaca494cb052df503e21a5c8dc2e227016baad3f21e94bfbc71d",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.2/YBOT-2.1.2-ios.ipa"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "macos",
+      "version": "1.2.8",
+      "build": "17",
+      "name": "RBOWZR-1.2.8-mac.dmg",
+      "size": 630052860,
+      "sha256": "45ddbdefdd4c12399b976b9dc253d08f415e88268e6d7459f9e9f7f326e82a64",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v1.2.8/RBOWZR-1.2.8-mac.dmg"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "ios",
+      "version": "1.2.8",
+      "build": "17",
+      "name": "RBOWZR-1.2.8-ios.ipa",
+      "size": 639888545,
+      "sha256": "569c9137ee4a5f574788a2f68a946bff1975638717b0e762fc981d13ed0070cd",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v1.2.8/RBOWZR-1.2.8-ios.ipa"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "macos",
+      "version": "1.2.2",
+      "build": "9",
+      "name": "RBOWZR-1.2.2.dmg",
+      "size": 626877777,
+      "sha256": "f8263bb9981d5f286189819fe743e55106714dd73af0aaf272e5c83a2f5effe4",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v1.2.2/RBOWZR-1.2.2.dmg"
+    },
+    {
+      "app": "ybot",
+      "platform": "macos",
+      "version": "0.3.8",
+      "build": "2026100507",
+      "name": "YBOT-0.3.8.dmg",
+      "size": 678423676,
+      "sha256": "e25ab9935bb0e59e62329c4ee50fc4b5fc226049e2e81ff7bfb018262c0a58ec",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v0.3.8/YBOT-0.3.8.dmg"
+    },
+    {
+      "app": "rbowzr",
+      "platform": "android",
+      "version": "2.1.9",
+      "build": "219",
+      "name": "RBOWZR-2.1.9-android-debug.apk",
+      "size": 38288145,
+      "sha256": "7d1a34fb12155056687931e74e0fa53878b142341ca5502fd860d072d63dcee4",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/rbowzr-v2.1.9/RBOWZR-2.1.9-android-debug.apk"
+    },
+    {
+      "app": "ybot",
+      "platform": "android",
+      "version": "2.1.9",
+      "build": "219",
+      "name": "YBOT-2.1.9-android-debug.apk",
+      "size": 20996705,
+      "sha256": "42c5557df8c3b492973ad2a493e1e60793f731c67e704bb33e5cd6c3d732f295",
+      "url": "https://github.com/rizalward/rizal.info/releases/download/ybot-v2.1.9/YBOT-2.1.9-android-debug.apk"
+    },
+    {
+      "app": "dragonskull-rvm",
+      "platform": "linux",
+      "version": "0.2.2",
+      "build": "2026102201",
+      "name": "DRAGONSKULL-RVM-0.2.2-linux-x86_64.tar.zst",
+      "size": 1595960663,
+      "sha256": "f212e26714087d4768b0b7b7408a5b539e1f260f5ee871265e6571aa31f23bc4",
+      "url": "https://github.com/rizalward/DRAGONSKULL-RVM/releases/download/v0.2.2/DRAGONSKULL-RVM-0.2.2-linux-x86_64.tar.zst"
+    },
+    {
+      "app": "dragonskull-rvm",
+      "platform": "macos",
+      "version": "0.2.2",
+      "build": "2026102201",
+      "name": "DRAGONSKULL-RVM-0.2.2-macos.tar.zst",
+      "size": 1185355308,
+      "sha256": "2be666aaf3c3cf7760c8f3aefb579d05f50cd175728436a6282e477483e866cd",
+      "url": "https://github.com/rizalward/DRAGONSKULL-RVM/releases/download/v0.2.2/DRAGONSKULL-RVM-0.2.2-macos.tar.zst"
+    }
+  ],
+  "lab": [
+    {
+      "app": "rbowzr",
+      "platform": "ios",
+      "version": "1.2.2",
+      "build": "9",
+      "size": 680856269,
+      "note": "app bundle incl. fused heart · lab USB / Wi-Fi devicectl install · no public IPA"
+    },
+    {
+      "app": "ybot",
+      "platform": "ios",
+      "version": "0.3.8",
+      "build": "2026100507",
+      "size": null,
+      "note": "PUBLIC flavour incl. fused heart · lab USB / Wi-Fi devicectl install · no public IPA"
+    }
+  ],
+  "held": [
+    {
+      "version": "2.1.9",
+      "platforms": [
+        "macos",
+        "ios"
+      ],
+      "apps": [
+        "rbowzr",
+        "ybot"
+      ],
+      "note": "2.1.9 macOS/iOS builds held: not clean yet (need rebuild). 2.1.5 stays current for Mac/iPhone."
+    }
+  ]
+}
