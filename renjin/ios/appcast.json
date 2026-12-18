@@ -1,0 +1,47 @@
+{
+ "product": "RENJIN",
+ "id": "renjin-ios",
+ "platform": "ios",
+ "bundleId": "info.rizalward.renjin.cryptobot",
+ "lineVersion": "0.2",
+ "updated": "2026-12-18T03:10:08Z",
+ "latest": {
+  "version": "0.2.6",
+  "build": 14,
+  "commit": "Neo seat: /Users/rizalsystem/Desktop/RKLOWD/RENJIN-XCODE-20261209/RZL RENJIN Ai CRYPTOBOT MODEL (project.pbxproj CURRENT_PROJECT_VERSION 14; no git commit on seat)",
+  "repo": "local: R/ЯLAB/RENJIN/RZL RENJIN Ai CRYPTOBOT MODEL",
+  "artifact": {
+   "name": "RENJIN-0.2.6-14-ios.zip",
+   "size": 5658950,
+   "sha256": "678e987129b00885d915fc7c027b2c610571dd0db603960be72f87fde7ff0ed1",
+   "storage": "neo-local (not published: development-signed, embeds a provisioning profile)",
+   "path": "R/ЯLAB/RENJIN/RELEASES/0.2.6-14/RENJIN-0.2.6-14-ios.zip"
+  },
+  "appTreeSha256": "c3a00ef5d61829887e0dc1b6cf13a0f811394210baa62bfedf819d47cb80e52c",
+  "appTreeFiles": 75,
+  "appTreeMethod": "sha256 over lines '<sha256>  <relative path>\\n' of every file in RENJINCryptobot.app sorted by path (LC_ALL=C), excluding _CodeSignature",
+  "binarySha256": "f2982e94286d4ce746c1944e7bac51ae32480a233905d5970083eeec32696154",
+  "weights": {
+   "pin": "826924afcd20515ecac10abac6a9a214e7a9d11136075f4e70625ddb783c51b1",
+   "pinHO": 2.420438,
+   "boot": "best -> latest -> pin 826924af (app-local checkpoints); bundled seed step-3498-147f8b73 (HO 2.255908) promotes on launch when sha256 verifies and HO improves"
+  },
+  "notes": "Build 14: GROWN checkpoint 147f8b73 (step 3498, HO 2.255908 vs marker 1b13312a 2.336112; QA 8/10, UNK 4/4, v2 retention 0.9727; corpus v3-clean+lessons-461, 612 lines) bundled as seed and promoted on launch; R 83.63452 / Imc2 3215.17240 top readout with marker-chain guard (anchor = previous marker, Chase decision 2026-12-17 19:53 MT) and add-only ledger merge; hardened readout injection. Carries build 13 (rgrow replay-mix, RMAIL inbox triage/debug, verify/greenlight sections). Weights pin 826924af unchanged as fallback. Installed + verified: Neo readout R 83.63452 IMC2 3215.17240 HO 2.256 (2026-12-17 ~20:00 MT); 17e b14 installed via Xcode Run ~20:03 MT (readout evidence pending Chase screenshot)."
+ },
+ "install": {
+  "method": "Neo RENJIN auto-update agent: devicectl install on the 17e when connected and unlocked (iOS apps cannot replace themselves); app data (checkpoints) is kept",
+  "devices": [
+   "iPhone 17e"
+  ],
+  "itms-services": "none (no OTA manifest exists)"
+ },
+ "verify": {
+  "feedEntry": "appcast.renjin.ios",
+  "sidecar": "/renjin/ios/appcast.json.sig.json",
+  "root": "7c843e232d28",
+  "verifier": "/rtor/rtor-verify.js",
+  "rule": "install only when this appcast's sidecar verifies against the GHOSTKEY root and the artifact's size+sha256 match latest.artifact"
+ },
+ "signed": false,
+ "note": "Signature lives only in the sidecar (appcast.json.sig.json), made by RCODE on the iPhone 17e under the auto-sign policy; bots never sign. Unsigned, tampered or size/sha256-mismatched = REFUSED."
+}
